@@ -54,4 +54,4 @@ Los módulos me ahorraron mucho trabajo. Con `random` obtuve las decisiones alea
 
 ## Autor
 
-NOMBRE APELLIDO
+José de Jesús González Luna
